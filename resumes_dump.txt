@@ -1,0 +1,153 @@
+====================================
+FILE: Abinash_Balaraman _Resume.pdf
+====================================
+--- PAGE 1 ---
+ABINASH BALARAMAN
+📧  abnsbp@gmail.com  |  🔗  linkedin.com/in/abinashbalaraman  |  💻  github.com/AbinashBalaraman
+PROFESSIONAL SUMMARY
+Full-Stack Developer and AI/ML Engineer with a dual Computer Science and MBA background, specializing in building production-
+grade web platforms, autonomous AI systems, and data-driven solutions. Experienced in designing end-to-end data pipelines,
+deploying serverless architectures on AWS and Netlify, and integrating large language models (NVIDIA NIM, Gemini, Claude) into real-
+world applications. Proven ability to deliver scalable solutions from concept to production deployment.
+TECHNICAL SKILLS
+Languages Python, JavaScript, TypeScript, SQL, MQL5, C
+Frontend React, Next.js, HTML5, CSS3, Tailwind CSS, Vite
+Backend Flask, FastAPI, Django, Node.js, REST APIs
+AI / ML LangChain, NVIDIA NIM, Gemini API, Claude API, Scikit-learn, PyTorch, Neural Networks
+Cloud & DevOps AWS (EC2, S3, RDS, Lambda), Docker, Netlify, Vercel, CI/CD
+Databases PostgreSQL, MongoDB, Supabase, SQLite, Redis
+Tools & Protocols Git, MCP (Model Context Protocol), WebSocket, REST, Cron Scheduling
+EDUCATION & CERTIFICATIONS
+MBA — Systems · Annamalai University (Graduated Jun 2025)
+BE — Computer Science & Engineering (85%) · Annai Mira College of Engineering (Graduated May 2023)
+CERTIFICATIONS
+AWS Cloud Practitioner Certification · Amazon Web Services (2024)
+Fundamentals of Digital Marketing · Google (2023)
+PROFESSIONAL EXPERIENCE
+Data Science Intern — Kestone Integrated Marketing Services
+Jun 2025 – Sep 2025
+Performed data preprocessing, analysis, and visualization across 50K+ customer records using Python and Pandas, delivering
+actionable business insights to cross-functional teams
+Applied unsupervised machine learning techniques (K-Means, DBSCAN) for customer segmentation, identifying 5 distinct
+behavioral clusters that informed targeted marketing strategy
+Built automated ETL data pipelines that improved dataset quality and reduced manual processing time by 40%
+Developed interactive dashboards to communicate analytical findings to marketing, operations, and executive stakeholders
+AWS Cloud Intern — Vinsys IT Services
+Dec 2023 – Mar 2024
+Configured and managed core AWS infrastructure including EC2, S3, RDS, and Lambda for production web application
+deployments
+Deployed and maintained scalable cloud applications, ensuring 99.5% uptime and optimized resource allocation across
+environments
+Monitored system health using AWS CloudWatch, proactively identifying and resolving backend performance bottlenecks
+Gained hands-on certification-track experience in cloud architecture, IAM security policies, and continuous performance
+optimization
+KEY PROJECTS
+--- PAGE 2 ---
+DailyAI — Autonomous AI Newsroom (Vibeathon 2026 Entry)
+NVIDIA NIM (253B Nemotron Ultra), Netlify Serverless Functions, Vite, Blob Store
+Architected a fully autonomous editorial pipeline that ingests live wire data, cross-references sources, and publishes long-form
+investigative reports using a 253-billion parameter LLM — with zero human editors
+Designed async pre-generation architecture using Netlify Background Functions to eliminate serverless timeout constraints while
+delivering instant UI load times
+Implemented persistent caching layer (Netlify Blobs) for content storage, reducing redundant API calls by 90%
+Built interactive AI-powered Q&A system allowing readers to interrogate article context in real-time
+AI Agentic Workflows — Autonomous Agent Suite
+Python, LangChain, Google APIs, Claude API
+Developed comprehensive suite of autonomous AI agents integrating with Google Calendar, Claude, and multiple external APIs
+using LangChain orchestration framework
+Implemented multi-step reasoning chains with tool-use capabilities for calendar management, data retrieval, and automated task
+execution
+SpeedFacts — AI Study Materials Generator
+Python, Flask, Gemini API, JavaScript, Bootstrap
+Built full-stack web application generating comprehensive PDF study guides using Google's Gemini API with real-time content
+streaming
+Implemented server-side PDF generation pipeline with custom formatting and export functionality
+Deployed production application on Vercel with automated CI/CD pipeline
+Quantitative Data Pipelines — Market Analytics
+Python, Pandas, Scikit-Learn, Machine Learning
+Built end-to-end data pipelines for financial market data scraping, cleansing, transformation, and analysis
+Applied unsupervised ML clustering (K-Means) for customer segmentation across large datasets, delivering actionable business
+intelligence
+====================================
+FILE: Santhosh_B__CV 3.pdf
+====================================
+--- PAGE 1 ---
+SANTHOSH B 
+AI Engineer  ·  LLM Applications  ·  Multi-Agent Systems  ·  RAG Pipelines 
+santhosh824827@gmail.com  ·  +91-8248275390  ·  Bangalore, India  ·  LinkedIn 
+ 
+PROFESSIONAL SUMMARY 
+AI Engineer with 2+ years building production-grade LLM systems, multi-agent orchestration pipelines, and high-
+throughput vector search platforms. As the lead AI engineer within a 3-member team, delivered a stateful multi-
+agent BDR system (LangGraph + RAG) that improved B2B engagement by 30%, and a real-time facial 
+recognition service processing thousands of images with sub-second latency. Experienced across the full AI stack 
+— from prompt engineering and RAG design to real-time WebSocket streaming, async backends 
+(FastAPI/Django, Celery, Redis), and cloud-ready deployments. Driven by a bias toward measurable outcomes 
+and production reliability. 
+ 
+WORK EXPERIENCE 
+AI / Data Scientist  |  Kestone Integrated Marketing Limited  |  Feb 2024 – Present 
+• Architected and shipped a production RAG system (OpenAI GPT-4 + Pinecone) for personalized event 
+recommendations, directly improving audience engagement by 30%. 
+• Built real-time multi-modal AI pipelines (video, PDF, web) using OpenAI Whisper and GPT models, reducing 
+manual content processing time by ~60%. 
+• Engineered high-concurrency REST APIs (Django DRF / FastAPI) capable of handling thousands of 
+simultaneous requests; offloaded heavy inference tasks to Celery/Redis workers, cutting average API 
+response latency by 40%. 
+• Designed and deployed event-driven WhatsApp automation workflows via webhook integrations, enabling 
+24/7 AI-driven lead engagement at zero additional headcount. 
+• Implemented real-time streaming chatbot using WebSockets, delivering token-by-token LLM responses for 
+low-latency conversational AI experiences in production. 
+• Led integration of LinkedIn data pipelines for hyper-personalized outreach, generating tailored tele-calling 
+scripts and networking recommendations at scale. 
+Data Science Intern  |  Kestone Integrated Marketing Limited  |  Oct 2023 – Jan 2024 
+• Developed RAG pipelines and LLM workflows using LangChain and LlamaIndex, cutting retrieval latency by 
+optimizing vector index configurations. 
+• Optimized semantic search and retrieval systems using FAISS and Pinecone, improving answer relevance 
+scores in internal evaluations by 25%. 
+ 
+KEY PROJECTS 
+VIRSA – AI Virtual Business Development Representative  —  LangGraph · LangChain · Pinecone · FAISS · 
+GPT-4 · Gemini · Django · Celery · Redis · MongoDB  |  May 2025 – Jan 2026 
+• Designed a stateful multi-agent orchestration system using LangGraph, coordinating specialized agents for 
+intent detection, content recommendation, and output validation — reducing invalid/hallucinated responses by 
+implementing an Evaluator-Optimizer pattern. 
+• Built a dual-index RAG knowledge system (Pinecone + FAISS) over a 1,000+ asset library, enabling sub -
+second context-aware retrieval with semantic similarity search via sentence-transformers. 
+• Engineered end-to-end lead qualification workflows mapping user interactions across the AIDA funnel 
+(Awareness → Action); classified user intent and engagement warmth in real-time using LLM-driven scoring. 
+• Automated LinkedIn data ingestion pipeline to generate hyper-personalized outreach content (one-liners, 
+scripts, session recommendations) for each prospect profile at scale. 
+--- PAGE 2 ---
+• Scaled async AI workflows with Celery + Redis for background LLM and scraping tasks, reducing bulk 
+campaign processing time and improving system throughput significantly. 
+FaceGallery AI – Real-Time Facial Recognition & Biometric Search  —  InsightFace · FAISS · FastAPI · 
+ONNX Runtime · Celery · Redis · MongoDB · OpenCV  |  Dec 2025 – Jan 2026 
+• Built an end-to-end facial recognition pipeline using InsightFace (SCRFD + IResNet-50), converting raw 
+images into 512-D vector embeddings for large-scale identity matching. 
+• Implemented FAISS-based vector similarity search (L2 distance) across thousands of embeddings, achieving 
+sub-millisecond identity lookups — orders of magnitude faster than SQL-based alternatives. 
+• Architected a distributed async processing pipeline (Celery + Redis) for batch image ingestion and model 
+inference, preventing API blocking and maintaining seamless UX during high-volume uploads. 
+• Optimized CPU-based model inference using ONNX Runtime, reducing per-image response time and 
+designing a modular architecture ready for GPU acceleration (CUDAExecutionProvider).  
+• Designed a cross-gallery biometric identity tagging system: identify a person once, propagate automatically 
+across all galleries via similarity matching — eliminating redundant manual tagging. 
+ 
+TECHNICAL SKILLS 
+ 
+Languages & Frameworks: Python, FastAPI, Django (DRF), FastAPI 
+AI / ML: LLMs, Prompt Engineering, RAG, LangChain, LangGraph, OpenAI GPT -4, Google Gemini, LLaMA, 
+Whisper, Transformers, Sentence-Transformers, InsightFace, ONNX Runtime 
+Vector Search & Databases: FAISS, Pinecone, MongoDB, Redis, 
+Async & Backend: Celery, WebSockets, SSE, Gunicorn, Uvicorn, Nginx 
+DevOps & Infra: Docker, Linux, AWS (boto3), uv 
+ 
+EDUCATION 
+Bachelor of Engineering – Computer Science  |  Annai Mira College of Engineering and Technology  |  
+CGPA: 8.25  |  Jul 2019 – Jun 2023 
+====================================
+FILE: VigneshKumarMResume.pdf (2).pdf
+====================================
+--- PAGE 1 ---
+

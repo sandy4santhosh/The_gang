@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENG // TRIO — Engineering Gang Portfolio</title>
+  <meta name="description" content="Official Engineering Gang Portfolio of Santhosh B, Abinash Balaraman, and Vignesh Kumar M. Born as Engineers. Driven by hunger to achieve things that make us heroes.">
+  <meta name="theme-color" content="#07080c">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- FontAwesome / Feather Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Particle Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+  <div class="grid-overlay"></div>
+  <div class="ambient-glow" id="ambientGlow"></div>
+
+  <!-- Header & Top 3-Person Toggle Switcher -->
+  <header class="header-bar">
+    <div class="container nav-container">
+      <a href="#" class="brand-logo">
+        <span style="color: var(--active-accent);">ENG //</span> TRIO
+        <span class="brand-badge" id="brandStatus">GANG MODE</span>
+      </a>
+
+      <!-- TOP 3-PERSON TOGGLE SWITCHER -->
+      <div class="toggle-switcher-wrapper">
+        <button class="toggle-btn active" data-target="gang">
+          <i class="fa-solid fa-fire"></i> THE GANG
+        </button>
+        <button class="toggle-btn" data-target="santhosh">
+          <i class="fa-solid fa-bolt"></i> SANTHOSH B
+        </button>
+        <button class="toggle-btn" data-target="abinash">
+          <i class="fa-solid fa-robot"></i> ABINASH B
+        </button>
+        <button class="toggle-btn" data-target="vignesh">
+          <i class="fa-solid fa-wrench"></i> VIGNESH KUMAR
+        </button>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="about">
+    <div class="container">
+      <div class="hero-layout">
+        
+        <!-- Hero Text -->
+        <div class="hero-content">
+          <div class="hero-tag">
+            <span class="mono-tag" id="heroMonoTag">01 // ENGINEERING GANG SHOWCASE</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">
+            WE WERE BORN AS ENGINEERS.
+          </h1>
+
+          <p class="hero-subtitle" id="heroSubtitle">
+            Driven by an unyielding <strong>hunger to achieve</strong>, innovate, and master complex systems. 
+            We build high-concurrency <strong>AI multi-agent frameworks</strong>, <strong>autonomous pipelines</strong>, 
+            and <strong>enterprise .NET Core platforms</strong> that solve high-stakes challenges.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary" id="heroPrimaryBtn">
+              <i class="fa-solid fa-layer-group"></i> Explore Projects
+            </a>
+            <button class="btn-secondary" id="openGangResumeBtn">
+              <i class="fa-solid fa-file-pdf"></i> Download Resumes
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Avatars Visual Trio -->
+        <div class="hero-visual">
+          <div class="trio-cards-container">
+            
+            <!-- Santhosh Card -->
+            <div class="member-avatar-card active" data-member="santhosh" id="avatarCardSanthosh">
+              <div class="avatar-wrapper">
+                <img src="santhosh_image.jpg" alt="Santhosh B" class="avatar-img">
+                <span class="online-dot"></span>
+              </div>
+              <h3 class="card-member-name">Santhosh B</h3>
+              <p class="card-member-role">Lead AI Engineer</p>
+            </div>
+
+            <!-- Abinash Card -->
+            <div class="member-avatar-card" data-member="abinash" id="avatarCardAbinash">
+              <div class="avatar-wrapper">
+                <img src="abinash_image.jpg" alt="Abinash Balaraman" class="avatar-img">
+                <span class="online-dot"></span>
+              </div>
+              <h3 class="card-member-name">Abinash B</h3>
+              <p class="card-member-role">Full-Stack & AI/ML</p>
+            </div>
+
+            <!-- Vignesh Card -->
+            <div class="member-avatar-card" data-member="vignesh" id="avatarCardVignesh">
+              <div class="avatar-wrapper">
+                <img src="vigneshkumar_image.jpg" alt="Vignesh Kumar M" class="avatar-img">
+                <span class="online-dot"></span>
+              </div>
+              <h3 class="card-member-name">Vignesh Kumar</h3>
+              <p class="card-member-role">Healthcare .NET Dev</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Stats Strip -->
+      <div class="stats-strip">
+        <div class="stat-item">
+          <div class="stat-number">03<span>.</span></div>
+          <div class="stat-label">Core Engineers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">10<span>+</span></div>
+          <div class="stat-label">Production Systems</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">1000<span>+</span></div>
+          <div class="stat-label">Concurrent Users</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">99.5<span>%</span></div>
+          <div class="stat-label">System Uptime</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TEAM MEMBER SPOTLIGHT SECTION -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="mono-tag">02 // MEET THE TRIO</span>
+        <h2 class="section-title">Engineers Built for Impact</h2>
+        <p class="section-desc">Each engineer brings deep domain expertise across AI research, full-stack cloud platforms, and enterprise software systems.</p>
+      </div>
+
+      <div class="team-grid">
+        
+        <!-- Santhosh Card -->
+        <div class="team-card" style="--card-accent: var(--accent-santhosh);" id="teamCardSanthosh">
+          <div class="team-card-header">
+            <img src="santhosh_image.jpg" alt="Santhosh B" class="team-card-avatar">
+            <div class="team-card-meta">
+              <h3>Santhosh B</h3>
+              <p>LEAD AI ENGINEER</p>
+            </div>
+          </div>
+          <p class="team-bio">
+            2+ years building production-grade LLM multi-agent systems (LangGraph), high-throughput vector search (FAISS, Pinecone), real-time WebSockets, and RAG pipelines serving B2B enterprises.
+          </p>
+          <div class="badge-list">
+            <span class="skill-pill">LangGraph</span>
+            <span class="skill-pill">RAG Pipelines</span>
+            <span class="skill-pill">InsightFace</span>
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Pinecone</span>
+          </div>
+          <div class="team-card-footer">
+            <button class="resume-link-btn view-pdf-btn" data-pdf="Santhosh_B__CV 3.pdf" data-name="Santhosh B">
+              <i class="fa-solid fa-file-pdf"></i> View Resume
+            </button>
+            <a href="https://linkedin.com" target="_blank" class="resume-link-btn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Abinash Card -->
+        <div class="team-card" style="--card-accent: var(--accent-abinash);" id="teamCardAbinash">
+          <div class="team-card-header">
+            <img src="abinash_image.jpg" alt="Abinash Balaraman" class="team-card-avatar">
+            <div class="team-card-meta">
+              <h3>Abinash Balaraman</h3>
+              <p>FULL-STACK & AI/ML ENGINEER</p>
+            </div>
+          </div>
+          <p class="team-bio">
+            AWS Certified Cloud Practitioner with MBA Systems & BE CSE. Specializes in autonomous AI newsrooms (NVIDIA 253B Nemotron Ultra), serverless ETL pipelines, and Next.js full-stack web platforms.
+          </p>
+          <div class="badge-list">
+            <span class="skill-pill">NVIDIA NIM</span>
+            <span class="skill-pill">AWS Certified</span>
+            <span class="skill-pill">Next.js</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">LangChain</span>
+          </div>
+          <div class="team-card-footer">
+            <button class="resume-link-btn view-pdf-btn" data-pdf="Abinash_Balaraman _Resume.pdf" data-name="Abinash Balaraman">
+              <i class="fa-solid fa-file-pdf"></i> View Resume
+            </button>
+            <a href="https://linkedin.com/in/abinashbalaraman" target="_blank" class="resume-link-btn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Vignesh Card -->
+        <div class="team-card" style="--card-accent: var(--accent-vignesh);" id="teamCardVignesh">
+          <div class="team-card-header">
+            <img src="vigneshkumar_image.jpg" alt="Vignesh Kumar M" class="team-card-avatar">
+            <div class="team-card-meta">
+              <h3>Vignesh Kumar M</h3>
+              <p>HEALTHCARE .NET DEVELOPER</p>
+            </div>
+          </div>
+          <p class="team-bio">
+            3 years building enterprise healthcare systems serving 1000+ concurrent users. Led ASP.NET to .NET Core MVC migration, HIPAA-compliant messaging engines, and AI prompt translation pipelines.
+          </p>
+          <div class="badge-list">
+            <span class="skill-pill">C# / .NET Core</span>
+            <span class="skill-pill">ASP.NET MVC</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Claude AI</span>
+            <span class="skill-pill">HIPAA</span>
+          </div>
+          <div class="team-card-footer">
+            <button class="resume-link-btn view-pdf-btn" data-pdf="VigneshKumarMResume.pdf (2).pdf" data-name="Vignesh Kumar M">
+              <i class="fa-solid fa-file-pdf"></i> View Resume
+            </button>
+            <a href="https://linkedin.com" target="_blank" class="resume-link-btn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS SHOWCASE -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="mono-tag">03 // PROVEN DISCLOSURES & PROJECTS</span>
+        <h2 class="section-title">Production Engineering Deliverables</h2>
+        <p class="section-desc">Case studies and system architectures engineered for performance, security, and high reliability.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="projects-filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="santhosh">Santhosh's Systems</button>
+        <button class="filter-btn" data-filter="abinash">Abinash's Systems</button>
+        <button class="filter-btn" data-filter="vignesh">Vignesh's Systems</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="cloud">Full-Stack & Cloud</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project 1: VIRSA -->
+        <div class="project-card" data-owner="santhosh" data-category="ai">
+          <div class="project-top-row">
+            <div class="project-author-badge">
+              <img src="santhosh_image.jpg" alt="Santhosh" class="project-author-avatar">
+              <span>Santhosh B</span>
+            </div>
+            <span class="project-impact-badge">30% Engagement Boost</span>
+          </div>
+          <h3 class="project-title">VIRSA — Stateful Multi-Agent BDR System</h3>
+          <p class="project-desc">
+            Orchestrated a stateful multi-agent system using LangGraph + dual-index RAG (Pinecone + FAISS) over 1,000+ asset library.
+          </p>
+          <ul class="project-metrics-list">
+            <li>Evaluator-Optimizer pattern eliminating hallucinated responses</li>
+            <li>Sub-second semantic search & lead qualification across AIDA funnel</li>
+            <li>Async Celery + Redis workers handling high-concurrency ingestion</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tech-tags">
+              <span class="tech-tag">LangGraph</span>
+              <span class="tech-tag">GPT-4</span>
+              <span class="tech-tag">Pinecone</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">Celery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: DailyAI -->
+        <div class="project-card" data-owner="abinash" data-category="ai cloud">
+          <div class="project-top-row">
+            <div class="project-author-badge">
+              <img src="abinash_image.jpg" alt="Abinash" class="project-author-avatar">
+              <span>Abinash Balaraman</span>
+            </div>
+            <span class="project-impact-badge">Vibeathon 2026 Entry</span>
+          </div>
+          <h3 class="project-title">DailyAI — Autonomous AI Newsroom</h3>
+          <p class="project-desc">
+            Architected a zero-human editorial pipeline that ingests live wire data, cross-references sources, and publishes reports using a 253B Nemotron LLM.
+          </p>
+          <ul class="project-metrics-list">
+            <li>NVIDIA NIM 253B Nemotron Ultra integration</li>
+            <li>Netlify Background Functions avoiding serverless timeouts</li>
+            <li>Netlify Blobs persistent caching layer reducing API costs by 90%</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tech-tags">
+              <span class="tech-tag">NVIDIA NIM</span>
+              <span class="tech-tag">Netlify Serverless</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: EHR Platform -->
+        <div class="project-card" data-owner="vignesh" data-category="cloud">
+          <div class="project-top-row">
+            <div class="project-author-badge">
+              <img src="vigneshkumar_image.jpg" alt="Vignesh" class="project-author-avatar">
+              <span>Vignesh Kumar M</span>
+            </div>
+            <span class="project-impact-badge">1000+ Concurrent Users</span>
+          </div>
+          <h3 class="project-title">Electronic Health Record (EHR) Platform</h3>
+          <p class="project-desc">
+            Enterprise healthcare application managing patient records, appointments, and HIPAA-compliant clinical workflows.
+          </p>
+          <ul class="project-metrics-list">
+            <li>Led ASP.NET to .NET Core MVC migration, boosting performance by 40%</li>
+            <li>Optimized MySQL database (50 tables), reducing query latency by 35%</li>
+            <li>Built high-concurrency C# RESTful APIs handling hospital peak load</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tech-tags">
+              <span class="tech-tag">.NET Core MVC</span>
+              <span class="tech-tag">C#</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">HIPAA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: FaceGallery AI -->
+        <div class="project-card" data-owner="santhosh" data-category="ai">
+          <div class="project-top-row">
+            <div class="project-author-badge">
+              <img src="santhosh_image.jpg" alt="Santhosh" class="project-author-avatar">
+              <span>Santhosh B</span>
+            </div>
+            <span class="project-impact-badge">Sub-millisecond Search</span>
+          </div>
+          <h3 class="project-title">FaceGallery AI — Biometric Identity Matching</h3>
+          <p class="project-desc">
+            End-to-end facial recognition pipeline converting raw images into 512-D vector embeddings for instant identity matching.
+          </p>
+          <ul class="project-metrics-list">
+            <li>InsightFace (SCRFD + IResNet-50) + FAISS L2 similarity search</li>
+            <li>ONNX Runtime optimization for CPU/CUDA execution</li>
+            <li>Cross-gallery automatic biometric tagging system</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tech-tags">
+              <span class="tech-tag">InsightFace</span>
+              <span class="tech-tag">FAISS</span>
+              <span class="tech-tag">ONNX</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">OpenCV</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: SpeedFacts & AI Agent Workflows -->
+        <div class="project-card" data-owner="abinash" data-category="ai">
+          <div class="project-top-row">
+            <div class="project-author-badge">
+              <img src="abinash_image.jpg" alt="Abinash" class="project-author-avatar">
+              <span>Abinash Balaraman</span>
+            </div>
+            <span class="project-impact-badge">Real-Time Streaming</span>
+          </div>
+          <h3 class="project-title">SpeedFacts & AI Agentic Workflows</h3>
+          <p class="project-desc">
+            Full-stack AI study material generator and autonomous multi-agent tool suite integrated with Claude and Google APIs.
+          </p>
+          <ul class="project-metrics-list">
+            <li>Google Gemini API integration with real-time content streaming</li>
+            <li>Server-side PDF generation pipeline with automated formatting</li>
+            <li>LangChain tool-use orchestration for Google Calendar & task automation</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tech-tags">
+              <span class="tech-tag">Gemini API</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">LangChain</span>
+              <span class="tech-tag">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Trimed Bridge -->
+        <div class="project-card" data-owner="vignesh" data-category="cloud">
+          <div class="project-top-row">
+            <div class="project-author-badge">
+              <img src="vigneshkumar_image.jpg" alt="Vignesh" class="project-author-avatar">
+              <span>Vignesh Kumar M</span>
+            </div>
+            <span class="project-impact-badge">500+ Daily Messages</span>
+          </div>
+          <h3 class="project-title">Trimed Bridge — Secure Healthcare Messaging</h3>
+          <p class="project-desc">
+            Real-time provider-patient communication module with end-to-end encryption for HIPAA-compliant clinical notifications.
+          </p>
+          <ul class="project-metrics-list">
+            <li>Reliable message queuing and real-time status delivery tracking</li>
+            <li>AI Prompt engineering with Claude AI converting 70% codebase to Python</li>
+            <li>Reduced manual code migration timeline by 40%</li>
+          </ul>
+          <div class="project-footer">
+            <div class="tech-tags">
+              <span class="tech-tag">C# / REST</span>
+              <span class="tech-tag">Claude AI</span>
+              <span class="tech-tag">ASP.NET</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE TIMELINE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="mono-tag">04 // CAREER TRACK</span>
+        <h2 class="section-title">Work Experience & Milestones</h2>
+        <p class="section-desc">Track record across marketing tech, cloud infrastructure providers, and enterprise software engineering.</p>
+      </div>
+
+      <div class="timeline-container">
+        
+        <!-- Item 1: Santhosh at Kestone -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">AI / Data Scientist</h3>
+                <div class="timeline-company">Kestone Integrated Marketing Limited • Santhosh B</div>
+              </div>
+              <span class="timeline-date">Feb 2024 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Architected production RAG system (OpenAI GPT-4 + Pinecone) improving user engagement by 30%.</li>
+              <li>Engineered high-concurrency FastAPI/Django backends with Celery/Redis workers, cutting API latency by 40%.</li>
+              <li>Shipped multi-modal AI processing pipelines (video, PDF, web) using Whisper and GPT-4.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Item 2: Vignesh at Trimed -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Developer</h3>
+                <div class="timeline-company">Trimed Technologies • Vignesh Kumar M</div>
+              </div>
+              <span class="timeline-date">Feb 2023 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Architected EHR application serving 1,000 concurrent hospital users.</li>
+              <li>Led full-stack migration from legacy ASP.NET to .NET Core MVC, improving maintainability by 40%.</li>
+              <li>Engineered Claude AI prompt pipelines for HIPAA clinical accuracy and AI-driven code translation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Item 3: Abinash at Kestone & Vinsys -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Data Science & AWS Cloud Specialist</h3>
+                <div class="timeline-company">Kestone & Vinsys IT Services • Abinash Balaraman</div>
+              </div>
+              <span class="timeline-date">Dec 2023 – Sep 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Performed customer segmentation ML models across 50K+ records, building automated ETL pipelines.</li>
+              <li>Managed production AWS infrastructure (EC2, S3, RDS, Lambda) maintaining 99.5% uptime.</li>
+              <li>Earned AWS Cloud Practitioner Certification and completed MBA in Systems (2025).</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS MATRIX -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="mono-tag">05 // TECHNICAL MATRIX</span>
+        <h2 class="section-title">Gang Stack & Capabilities</h2>
+        <p class="section-desc">Comprehensive technology stack powering our autonomous agents, cloud services, and enterprise products.</p>
+      </div>
+
+      <div class="skills-matrix-grid">
+        
+        <!-- Category 1 -->
+        <div class="skill-category-card">
+          <h3 class="skill-category-title">
+            <i class="fa-solid fa-brain" style="color: var(--accent-santhosh);"></i> AI & Multi-Agent
+          </h3>
+          <div class="skills-badge-wrap">
+            <span class="skill-pill">LangGraph</span>
+            <span class="skill-pill">LangChain</span>
+            <span class="skill-pill">GPT-4 / Gemini</span>
+            <span class="skill-pill">NVIDIA NIM 253B</span>
+            <span class="skill-pill">Claude AI</span>
+            <span class="skill-pill">RAG Architectures</span>
+            <span class="skill-pill">InsightFace</span>
+            <span class="skill-pill">Whisper</span>
+            <span class="skill-pill">Prompt Engineering</span>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="skill-category-card">
+          <h3 class="skill-category-title">
+            <i class="fa-solid fa-code" style="color: var(--accent-abinash);"></i> Full-Stack & Systems
+          </h3>
+          <div class="skills-badge-wrap">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C# / .NET Core</span>
+            <span class="skill-pill">ASP.NET MVC</span>
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Django DRF</span>
+            <span class="skill-pill">React / Next.js</span>
+            <span class="skill-pill">JavaScript / TypeScript</span>
+            <span class="skill-pill">HTML5 & CSS3</span>
+            <span class="skill-pill">Flask</span>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="skill-category-card">
+          <h3 class="skill-category-title">
+            <i class="fa-solid fa-cloud" style="color: var(--accent-vignesh);"></i> Vector, Cloud & DevOps
+          </h3>
+          <div class="skills-badge-wrap">
+            <span class="skill-pill">FAISS</span>
+            <span class="skill-pill">Pinecone</span>
+            <span class="skill-pill">AWS (EC2, S3, RDS, Lambda)</span>
+            <span class="skill-pill">Celery & Redis</span>
+            <span class="skill-pill">MySQL & PostgreSQL</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Docker</span>
+            <span class="skill-pill">WebSockets & SSE</span>
+            <span class="skill-pill">ONNX Runtime</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- OFF THE CLOCK / PASSIONS (PRANEETH STYLE) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="mono-tag">06 // OFF THE CLOCK</span>
+        <h2 class="section-title">Beyond the Code</h2>
+        <p class="section-desc">What fuels our team when we step away from the monitors.</p>
+      </div>
+
+      <div class="off-clock-grid">
+        <div class="passion-card">
+          <div class="passion-icon">🎬</div>
+          <h3 class="passion-title">First-Day-First-Show</h3>
+          <p class="passion-desc">Die-hard cinema enthusiasts watching blockbusters on day 1.</p>
+        </div>
+        <div class="passion-card">
+          <div class="passion-icon">🏏</div>
+          <h3 class="passion-title">Cricket & Strategy</h3>
+          <p class="passion-desc">Following intense match tactics, analytics, and games.</p>
+        </div>
+        <div class="passion-card">
+          <div class="passion-icon">🤖</div>
+          <h3 class="passion-title">AI Hacks & Paper Research</h3>
+          <p class="passion-desc">Deconstructing new arXiv papers and hackathons (Vibeathon 2026).</p>
+        </div>
+        <div class="passion-card">
+          <div class="passion-icon">🏍️</div>
+          <h3 class="passion-title">Rides & Exploration</h3>
+          <p class="passion-desc">Unwinding with road journeys and exploring new sights.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & CONTACT -->
+  <footer class="footer-section" id="contact">
+    <div class="container footer-content">
+      <span class="mono-tag">07 // GET IN TOUCH</span>
+      <h2 style="font-size: 2.2rem; font-weight: 800;">Let's Build Something Heroic</h2>
+      <p style="color: var(--text-muted); max-width: 500px;">
+        Open to high-impact opportunities in AI engineering, full-stack cloud systems, and healthcare platforms.
+      </p>
+
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem;">
+        <a href="mailto:santhosh824827@gmail.com" class="btn-primary">
+          <i class="fa-solid fa-paper-plane"></i> Contact Santhosh
+        </a>
+        <a href="mailto:abnsbp@gmail.com" class="btn-primary" style="background: var(--accent-abinash);">
+          <i class="fa-solid fa-paper-plane"></i> Contact Abinash
+        </a>
+        <a href="mailto:vignesh.dev.kumar@gmail.com" class="btn-primary" style="background: var(--accent-vignesh);">
+          <i class="fa-solid fa-paper-plane"></i> Contact Vignesh
+        </a>
+      </div>
+
+      <div class="footer-socials" style="margin-top: 1.5rem;">
+        <a href="https://github.com/AbinashBalaraman" target="_blank" class="social-icon-btn"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon-btn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:santhosh824827@gmail.com" class="social-icon-btn"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+
+      <p style="color: var(--text-dim); font-size: 0.8rem; font-family: var(--font-mono); margin-top: 2rem;">
+        &copy; 2026 ENG // TRIO. Crafted for Santhosh B, Abinash Balaraman & Vignesh Kumar M.
+      </p>
+    </div>
+  </footer>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div class="modal-overlay" id="resumeModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div class="modal-title" id="modalTitle">Resume Preview</div>
+        <button class="modal-close-btn" id="closeModalBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="resumeIframe" src="" title="Resume Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
